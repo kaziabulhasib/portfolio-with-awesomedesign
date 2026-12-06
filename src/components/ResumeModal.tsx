@@ -28,6 +28,11 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     window.print();
   };
 
+  const github = portfolioData.personal.socials.find((social) => social.name === 'GitHub');
+  const linkedin = portfolioData.personal.socials.find((social) => social.name === 'LinkedIn');
+  const portfolio = portfolioData.personal.socials.find((social) => social.name === 'Portfolio');
+  const { personal } = portfolioData;
+
   return (
     <div
       role="dialog"
@@ -72,26 +77,53 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <p className="font-mono-code text-xs text-neutral-500 dark:text-neutral-400">
               {portfolioData.personal.role} • {portfolioData.personal.location.city}, {portfolioData.personal.location.country}
             </p>
-            <div className="flex flex-wrap gap-4 text-xs font-mono-code text-neutral-600 dark:text-neutral-400 pt-1">
-              <span>{portfolioData.personal.email}</span>
-              <span>•</span>
-              <a
-                href={portfolioData.personal.socials[0].url}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:underline flex items-center gap-1"
-              >
-                GitHub <ExternalLink className="w-2.5 h-2.5" />
-              </a>
-              <span>•</span>
-              <a
-                href={portfolioData.personal.socials[1].url}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:underline flex items-center gap-1"
-              >
-                LinkedIn <ExternalLink className="w-2.5 h-2.5" />
-              </a>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-mono-code text-neutral-600 dark:text-neutral-400 pt-1">
+              <span>{personal.email}</span>
+              {personal.phone && (
+                <>
+                  <span>•</span>
+                  <span>{personal.phone}</span>
+                </>
+              )}
+              {github && (
+                <>
+                  <span>•</span>
+                  <a
+                    href={github.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:underline flex items-center gap-1"
+                  >
+                    GitHub <ExternalLink className="w-2.5 h-2.5" />
+                  </a>
+                </>
+              )}
+              {linkedin && (
+                <>
+                  <span>•</span>
+                  <a
+                    href={linkedin.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:underline flex items-center gap-1"
+                  >
+                    LinkedIn <ExternalLink className="w-2.5 h-2.5" />
+                  </a>
+                </>
+              )}
+              {portfolio && (
+                <>
+                  <span>•</span>
+                  <a
+                    href={portfolio.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:underline flex items-center gap-1"
+                  >
+                    Portfolio <ExternalLink className="w-2.5 h-2.5" />
+                  </a>
+                </>
+              )}
             </div>
           </div>
 
@@ -100,9 +132,11 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <h2 className="text-xs font-mono-code uppercase tracking-widest text-neutral-500 border-b border-neutral-200 dark:border-neutral-800 pb-1">
               Professional Summary
             </h2>
-            <p className="text-xs sm:text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
-              {portfolioData.personal.bioParagraphs[0]} {portfolioData.personal.bioParagraphs[1]}
-            </p>
+            <div className="space-y-2 text-xs sm:text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+              {personal.bioParagraphs.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
           </div>
 
           {/* Experience */}
@@ -140,16 +174,22 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 Core Stack
               </h2>
               <p className="text-xs text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                React, TypeScript, Next.js, Node.js, Tailwind CSS, PostgreSQL, GraphQL, Vitest, CI/CD, Web Vitals, Design Systems.
+                React, Next.js, TypeScript, JavaScript, Node.js, Express.js, MongoDB, PostgreSQL, Tailwind CSS, Storybook, Git, GitHub.
               </p>
             </div>
             <div className="space-y-2">
               <h2 className="text-xs font-mono-code uppercase tracking-widest text-neutral-500 border-b border-neutral-200 dark:border-neutral-800 pb-1">
                 Education
               </h2>
-              <div className="text-xs text-neutral-700 dark:text-neutral-300">
-                <div className="font-medium">B.S. in Computer Science</div>
-                <div className="text-neutral-500">University of California, Berkeley (2015 – 2019)</div>
+              <div className="space-y-2 text-xs text-neutral-700 dark:text-neutral-300">
+                {portfolioData.education.map((entry) => (
+                  <div key={entry.id}>
+                    <div className="font-medium">{entry.degree}</div>
+                    <div className="text-neutral-500">
+                      {entry.institution} ({entry.period})
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

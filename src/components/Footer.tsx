@@ -22,13 +22,6 @@ export const Footer: React.FC = () => {
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-xs font-mono-code text-neutral-700 dark:text-neutral-300">
-              {portfolioData.personal.status.text}
-            </span>
-          </div>
-
           <button
             onClick={scrollToTop}
             aria-label="Scroll back to top"

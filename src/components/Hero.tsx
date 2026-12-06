@@ -83,7 +83,7 @@ export const Hero: React.FC = () => {
         {/* Editorial Main Headline */}
         <div className="space-y-6 max-w-4xl">
           <h1 className="font-editorial text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight text-neutral-950 dark:text-neutral-50">
-            Architecting <span className="italic font-normal">minimal interfaces</span> with mathematical precision &amp; typographic warmth.
+            Building <span className="italic font-normal">scalable interfaces</span> with clean, reusable code.
           </h1>
 
           <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-300 font-light leading-relaxed max-w-3xl">

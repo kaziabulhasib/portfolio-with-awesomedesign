@@ -42,15 +42,21 @@ export const Experience: React.FC = () => {
                       {item.role}
                     </h3>
                     <span className="text-neutral-400">at</span>
-                    <a
-                      href={item.companyUrl || '#'}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="group inline-flex items-center gap-1 font-editorial text-2xl text-neutral-900 dark:text-neutral-100 hover:text-neutral-600 dark:hover:text-neutral-300 underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700"
-                    >
-                      <span>{item.company}</span>
-                      <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 transition-opacity" />
-                    </a>
+                    {item.companyUrl ? (
+                      <a
+                        href={item.companyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="group inline-flex items-center gap-1 font-editorial text-2xl text-neutral-900 dark:text-neutral-100 hover:text-neutral-600 dark:hover:text-neutral-300 underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-700"
+                      >
+                        <span>{item.company}</span>
+                        <ArrowUpRight className="w-4 h-4 opacity-50 group-hover:opacity-100 transition-opacity" />
+                      </a>
+                    ) : (
+                      <span className="font-editorial text-2xl text-neutral-900 dark:text-neutral-100">
+                        {item.company}
+                      </span>
+                    )}
                   </div>
                   <p className="text-sm text-neutral-600 dark:text-neutral-400 mt-2 leading-relaxed">
                     {item.description}

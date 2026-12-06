@@ -51,12 +51,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
             <span className="font-editorial text-base font-semibold tracking-tight text-neutral-900 dark:text-neutral-100 leading-none">
               {portfolioData.personal.name}
             </span>
-            <div className="flex items-center gap-1.5 mt-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-[11px] font-mono-code text-neutral-500 dark:text-neutral-400 leading-none">
-                Available for work
-              </span>
-            </div>
           </div>
         </a>
 

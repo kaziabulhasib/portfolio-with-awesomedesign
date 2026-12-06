@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Copy, Check, Send, Sparkles, MessageSquare } from 'lucide-react';
+import { Mail, Copy, Check, Send, Sparkles, MessageSquare, Phone } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { portfolioData } from '../data/portfolioData';
 
@@ -57,7 +57,7 @@ export const Contact: React.FC = () => {
           {/* Left Column: Direct Email & Editorial invite */}
           <div className="lg:col-span-5 space-y-6">
             <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-300 font-light leading-relaxed">
-              Whether you are looking to assemble a bespoke web app, modernize an existing design system, or explore a strategic advisory role, I&apos;d love to hear from you.
+              Whether you are looking for a React / Next.js developer, need a reusable design system built, or want a full-stack MERN application delivered, I&apos;d love to hear from you.
             </p>
 
             {/* Email quick card */}
@@ -85,6 +85,12 @@ export const Contact: React.FC = () => {
                   </>
                 )}
               </button>
+              {portfolioData.personal.phone && (
+                <div className="flex items-center gap-2 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs font-mono-code text-neutral-600 dark:text-neutral-400">
+                  <Phone className="w-3.5 h-3.5" />
+                  <span>{portfolioData.personal.phone}</span>
+                </div>
+              )}
             </div>
 
             {/* Social Handles */}

@@ -10,10 +10,10 @@ export const Articles: React.FC = () => {
         <div className="pb-8 border-b border-neutral-200 dark:border-neutral-800">
           <div className="flex items-center gap-2 text-xs font-mono-code text-neutral-500 dark:text-neutral-400 mb-3 uppercase tracking-widest">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>Essays &amp; Writing</span>
+            <span>Notes &amp; Writing</span>
           </div>
           <h2 className="font-editorial text-3xl sm:text-4xl text-neutral-950 dark:text-neutral-50 font-normal">
-            Thoughts on Architecture &amp; Typography
+            Thoughts on Frontend Development &amp; Design Systems
           </h2>
         </div>
 

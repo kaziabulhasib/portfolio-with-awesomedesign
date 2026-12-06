@@ -65,6 +65,7 @@ export interface PersonalInfo {
     timezone: string;
   };
   email: string;
+  phone?: string;
   socials: {
     name: string;
     label: string;
@@ -73,10 +74,19 @@ export interface PersonalInfo {
   }[];
 }
 
+export interface EducationItem {
+  id: string;
+  degree: string;
+  institution: string;
+  period: string;
+  details?: string;
+}
+
 export interface PortfolioData {
   personal: PersonalInfo;
   projects: Project[];
   experience: ExperienceItem[];
   skills: SkillCategory[];
+  education: EducationItem[];
   articles: Article[];
 }

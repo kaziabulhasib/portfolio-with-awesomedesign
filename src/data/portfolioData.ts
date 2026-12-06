@@ -8,133 +8,114 @@ import type { PortfolioData } from '../types/portfolio';
  */
 export const portfolioData: PortfolioData = {
   personal: {
-    name: 'Alex Rivera',
-    initials: 'AR',
-    role: 'Senior Frontend & Full-Stack Developer',
-    tagline: 'Designing calm, high-performance interfaces with meticulous attention to typography, typography balance, and modern web architecture.',
-    editorialQuote: '“Simplicity is not the lack of clutter, but the mastery of proportion, clarity, and purpose.”',
+    name: 'Kazi MD Abul Hasib',
+    initials: 'KH',
+    role: 'React / Next.js Developer | MERN Stack',
+    tagline:
+      'Frontend Developer building scalable UI components and reusable design systems, with full-stack experience in Node.js, Express.js, and MongoDB.',
+    editorialQuote:
+      '“Clean, maintainable, and reusable code — translated from Figma into production-ready interfaces.”',
     bioParagraphs: [
-      'I am an engineer and interface craftsman with 6+ years of experience building modern web products. My work bridges the space between rigorous software engineering and restrained, intentional visual design.',
-      'Currently focused on building responsive web apps with React, TypeScript, Next.js, Tailwind CSS, and scalable cloud architectures. I care deeply about web performance, accessible interaction design, and developer ergonomics.',
-      'When not coding, I write about web performance, experiment with generative typography, and explore minimalist architectural photography.'
+      'Frontend Developer with hands-on experience in building scalable UI components and contributing to a reusable component library in a production environment. Strong expertise in React.js and modern UI practices, with a focus on clean, maintainable, and reusable code.',
+      'Experienced in translating Figma designs into production-ready, responsive interfaces and collaborating closely with UI/UX teams.',
+      'Possess working knowledge of backend development using Node.js, Express.js, and MongoDB, including REST API integration, JWT authentication, and database operations.'
     ],
     status: {
       available: true,
-      text: 'Available for select contract & full-time roles'
+      text: 'Open to opportunities'
     },
     location: {
-      city: 'San Francisco',
-      country: 'USA',
-      timezone: 'America/Los_Angeles'
+      city: 'Burdwan',
+      country: 'West Bengal, India',
+      timezone: 'Asia/Kolkata'
     },
-    email: 'alex.rivera.dev@example.com',
+    email: 'hasibkazi420@gmail.com',
+    phone: '+91 7031694396',
     socials: [
       {
         name: 'GitHub',
-        label: 'github.com/alexrivera',
-        url: 'https://github.com',
-        handle: '@alexrivera'
+        label: 'github.com/kaziabulhasib',
+        url: 'https://github.com/kaziabulhasib',
+        handle: '@kaziabulhasib'
       },
       {
         name: 'LinkedIn',
-        label: 'linkedin.com/in/alexrivera-dev',
-        url: 'https://linkedin.com',
-        handle: 'in/alexrivera-dev'
+        label: 'linkedin.com/in/kazi-md-abul-hasib',
+        url: 'https://www.linkedin.com/in/kazi-md-abul-hasib/',
+        handle: 'in/kazi-md-abul-hasib'
       },
       {
-        name: 'X (Twitter)',
-        label: 'x.com/alexrivera_dev',
-        url: 'https://x.com',
-        handle: '@alexrivera_dev'
+        name: 'Portfolio',
+        label: 'kaziabulhasib.vercel.app',
+        url: 'https://kaziabulhasib.vercel.app/',
+        handle: 'kaziabulhasib.vercel.app'
       },
       {
-        name: 'ReadCV',
-        label: 'read.cv/alexrivera',
-        url: 'https://read.cv',
-        handle: 'alexrivera'
+        name: 'Medium',
+        label: 'medium.com/@hasibkazi',
+        url: 'https://medium.com/@hasibkazi',
+        handle: '@hasibkazi'
       }
     ]
   },
 
   projects: [
     {
-      id: 'lumina-analytics',
-      title: 'Lumina Analytics',
-      tagline: 'Real-time telemetry dashboard designed for high-density streaming metrics.',
+      id: 'expressmart',
+      title: 'ExpressMart',
+      tagline: 'E-commerce website with product browsing, cart management, and secure checkout.',
       category: 'Full Stack',
       year: '2025',
       featured: true,
-      role: 'Lead Architect & Designer',
-      metrics: '40% faster rendering latency & 120k daily active queries',
-      description: 'A minimalist analytics suite for engineering teams to monitor microservices and edge request latencies in real time without cognitive fatigue.',
-      longDescription: 'Lumina was conceived to rethink the overwhelming complexity of modern cloud monitoring dashboards. By employing calm typography, muted grayscale accents, and micro-sparklines, Lumina lets engineers spot anomalies in sub-second streaming data without visual distraction. Built with an optimized canvas rendering pipeline and WebSocket streaming protocol.',
-      technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Next.js', 'PostgreSQL', 'WebSockets'],
-      liveUrl: 'https://example.com/lumina',
-      githubUrl: 'https://github.com/example/lumina-analytics',
+      role: 'Full-Stack Developer',
+      description:
+        'E-commerce website with product browsing, cart management, coupon and discount support, and secure checkout with real-time order confirmation.',
+      longDescription:
+        'ExpressMart is an e-commerce website built with React, Express, MongoDB, Mongoose, JWT, bcrypt, Redis, Zustand, and Stripe. It supports product browsing and cart management with coupon and discount handling, JWT-based authentication, Redis-backed state, and secure checkout with payment integration and real-time order confirmation.',
+      technologies: ['React', 'Express', 'MongoDB', 'Mongoose', 'JWT', 'bcrypt', 'Redis', 'Zustand', 'Stripe'],
+      liveUrl: 'https://expressmart-25kl.onrender.com/',
+      githubUrl: 'https://github.com/kaziabulhasib/ExpressMart',
       highlights: [
-        'Custom WebGL virtualized canvas graph pipeline handling 50k points at 60fps',
-        'End-to-end type-safe API schema with zero runtime serialization overhead',
-        'Built keyboard-first shortcuts for instant filter slicing and triage logs'
+        'Product browsing and cart management with coupon and discount',
+        'Secure checkout and payment integration with real-time order confirmation'
       ]
     },
     {
-      id: 'verve-design-system',
-      title: 'Verve UI & Token Engine',
-      tagline: 'An accessible, headless component system tailored for editorial digital publications.',
+      id: 'bistro-boss',
+      title: 'Bistro Boss',
+      tagline: 'Food ordering website with a user-friendly menu and dashboard.',
       category: 'Frontend / UI',
       year: '2024',
       featured: true,
-      role: 'Design Systems Engineer',
-      metrics: 'Adopted by 14 product teams; 100% WCAG AAA compliance',
-      description: 'A production-grade, headless UI token library and component toolkit prioritizing fluid typography, dark mode balance, and strict keyboard navigation.',
-      longDescription: 'Verve solves the challenge of maintaining brand consistency across multi-brand digital publishers. It features a custom design token compiler that translates Figma primitives into CSS variables and typed React hooks, with built-in automated accessibility regression testing.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Radix UI', 'Storybook', 'Framer Motion'],
-      liveUrl: 'https://example.com/verve',
-      githubUrl: 'https://github.com/example/verve-tokens',
-      highlights: [
-        '100% keyboard accessible with zero focus trapping bugs in automated audits',
-        'Sub-15kb bundle size footprint through aggressive tree-shaking primitives',
-        'Automated visual regression tests running against 4 viewport dimensions'
-      ]
+      role: 'Frontend Developer',
+      description:
+        'Food ordering website with a user-friendly menu, user dashboard, and online payment system.',
+      longDescription:
+        'Bistro Boss is a food ordering website built with React, Tailwind, Firebase, and react-router-dom. It provides a user-friendly menu, a user dashboard for managing activity, and an online payment system for placing orders.',
+      technologies: ['React', 'Tailwind', 'Firebase', 'react-router-dom'],
+      liveUrl: 'https://bistro-boss-500ab.web.app/',
+      githubUrl: 'https://github.com/kaziabulhasib/bistro-boss-client',
+      highlights: ['User-friendly menu & user dashboard', 'Online payment system']
     },
     {
-      id: 'chronicle-markdown',
-      title: 'Chronicle Workspace',
-      tagline: 'Distraction-free markdown editor for technical writers and long-form essays.',
+      id: 'talkroute',
+      title: 'TalkRoute',
+      tagline: 'Community forum for posting, discussing, and voting on topics.',
       category: 'Full Stack',
       year: '2024',
       featured: true,
-      role: 'Sole Creator',
-      metrics: '28k GitHub stars & 45k monthly writers',
-      description: 'A local-first, distraction-free markdown studio with instant LaTeX rendering, bidirectional linking, and offline sync via CRDTs.',
-      longDescription: 'Chronicle brings the tactile feel of fine editorial print publishing into the browser. It features bidirectional link graph visualization, offline persistence with IndexedDB, and automatic export to PDF with custom typography stylesheets.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Y.js CRDTs', 'Vite', 'IndexedDB'],
-      liveUrl: 'https://example.com/chronicle',
-      githubUrl: 'https://github.com/example/chronicle-workspace',
+      role: 'Full-Stack Developer',
+      description:
+        'Community forum where users can post on various topics, vote on content, and filter posts with search.',
+      longDescription:
+        'TalkRoute is a community forum built with React, Express, MongoDB, JWT, and Firebase. Users can post on various topics, upvote or downvote content, and filter posts with a search option. The backend uses Express and MongoDB with JWT authentication.',
+      technologies: ['React', 'Express', 'MongoDB', 'JWT', 'Firebase'],
+      liveUrl: 'https://talk-route.web.app/',
+      githubUrl: 'https://github.com/kaziabulhasib/talkroute-client',
       highlights: [
-        'Conflict-free offline replication engine with Y.js and Web Workers',
-        'Custom typography engine supporting dynamic optical font sizing',
-        'Zero telemetry, local encryption by default with export to markdown & PDF'
-      ]
-    },
-    {
-      id: 'spectral-cli',
-      title: 'Spectral CLI & Engine',
-      tagline: 'Open-source benchmark utility for measuring Web Vitals and font layout shifts.',
-      category: 'Open Source',
-      year: '2023',
-      featured: false,
-      role: 'Maintainer',
-      metrics: 'Over 850k npm lifetime downloads',
-      description: 'A fast developer CLI and GitHub Action that identifies typography-induced cumulative layout shifts (CLS) before pull requests merge.',
-      longDescription: 'Web fonts frequently cause disruptive cumulative layout shifts when fallback metrics mismatch. Spectral calculates exact font metric overrides (ascent, descent, line-gap) to eliminate layout jumps entirely.',
-      technologies: ['Node.js', 'TypeScript', 'Chromium Headless', 'Tailwind CSS', 'GitHub Actions'],
-      liveUrl: 'https://example.com/spectral',
-      githubUrl: 'https://github.com/example/spectral-cli',
-      highlights: [
-        'Precise font metric calculations from raw TTF/WOFF2 font tables',
-        'CLI output formatted as clean markdown tables for CI/CD status comments',
-        'Lightweight footprint with zero native C++ compiler requirements'
+        'Post on various topics',
+        'Up/down vote system',
+        'Filter posts with search option'
       ]
     }
   ],
@@ -142,133 +123,88 @@ export const portfolioData: PortfolioData = {
   experience: [
     {
       id: 'exp-1',
-      period: '2023 — Present',
-      role: 'Senior Frontend Engineer',
-      company: 'Kinetic Labs',
-      companyUrl: 'https://example.com',
-      location: 'San Francisco, CA (Remote)',
-      type: 'Full-time',
-      description: 'Leading client architecture and design systems for enterprise-grade collaborative workflow tools.',
+      period: 'December 2025 — Present',
+      role: 'Software Engineering Intern',
+      company: 'Uzence Design Studio',
+      location: 'West Bengal, India',
+      type: 'Internship',
+      description:
+        'Contributing to a production design system and reusable component library.',
       achievements: [
-        'Rebuilt the flagship web application with React, reducing page load latency by 45% and eliminating unnecessary client re-renders.',
-        'Established company-wide frontend standards, automated CI accessibility gates, and shared component primitives.',
-        'Mentored 6 junior and mid-level engineers through bi-weekly architectural design reviews and pairing sessions.'
+        'Architected a reusable Design System using React/Tailwind',
+        'Developed high-performance, accessible components'
       ],
-      technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Next.js', 'GraphQL', 'Jest']
-    },
-    {
-      id: 'exp-2',
-      period: '2021 — 2023',
-      role: 'Full Stack Engineer',
-      company: 'Aura Studio',
-      companyUrl: 'https://example.com',
-      location: 'New York, NY',
-      type: 'Full-time',
-      description: 'Engineered high-performance web applications and headless e-commerce platforms for global creative brands.',
-      achievements: [
-        'Delivered 9 bespoke web experiences featuring custom scroll interactions, 3D Canvas visualizers, and sub-1s Core Web Vitals.',
-        'Architected real-time inventory synchronization services handling 5,000+ orders during flash product releases.',
-        'Spearheaded transition from legacy CSS to modern utility-based architecture with Tailwind CSS, accelerating delivery speed by 3x.'
-      ],
-      technologies: ['React', 'Next.js', 'Node.js', 'Tailwind CSS', 'PostgreSQL', 'Redis']
-    },
-    {
-      id: 'exp-3',
-      period: '2019 — 2021',
-      role: 'Frontend Developer',
-      company: 'Monolith Media',
-      companyUrl: 'https://example.com',
-      location: 'Austin, TX',
-      type: 'Full-time',
-      description: 'Developed editorial publishing frontends, custom CMS preview pipelines, and interactive storytelling layouts.',
-      achievements: [
-        'Built dynamic responsive editorial templates visited by 2.4M unique readers monthly.',
-        'Integrated headless CMS content previews with optimistic real-time rendering.',
-        'Optimized responsive asset delivery, dropping mobile data payloads by 60%.'
-      ],
-      technologies: ['JavaScript (ES6+)', 'React', 'TypeScript', 'Sass', 'Webpack', 'REST APIs']
+      technologies: ['React', 'Tailwind CSS', 'Storybook', 'Git']
     }
   ],
 
   skills: [
     {
-      title: 'Frontend Architecture',
-      description: 'Building resilient, type-safe, and high-performance user interfaces.',
+      title: 'Languages',
+      description: 'Core languages used across frontend and backend development.',
       skills: [
-        { name: 'React / Next.js', highlight: true },
+        { name: 'JavaScript', highlight: true },
         { name: 'TypeScript', highlight: true },
-        { name: 'Tailwind CSS', highlight: true },
-        { name: 'HTML5 / Semantic Web' },
-        { name: 'CSS Architecture & Tokens' },
-        { name: 'State Machines & Zustand' },
-        { name: 'Framer Motion & Micro-interactions' },
-        { name: 'Web Performance & Core Web Vitals' }
+        { name: 'HTML' },
+        { name: 'CSS' }
       ]
     },
     {
-      title: 'Backend & Systems',
-      description: 'Crafting robust APIs, streaming protocols, and cloud services.',
+      title: 'Frontend Engineering',
+      description: 'Building scalable, responsive, and accessible interfaces with modern React tooling.',
       skills: [
-        { name: 'Node.js / Express', highlight: true },
-        { name: 'REST & GraphQL APIs' },
-        { name: 'PostgreSQL & Prisma' },
-        { name: 'Redis & Caching' },
-        { name: 'WebSockets & SSE' },
-        { name: 'Serverless Functions' }
+        { name: 'React', highlight: true },
+        { name: 'Next.js', highlight: true },
+        { name: 'React Native' },
+        { name: 'Tailwind', highlight: true },
+        { name: 'Responsive Design' },
+        { name: 'Accessibility' }
       ]
     },
     {
-      title: 'Tooling, Testing & DevOps',
-      description: 'Maintaining pristine developer experience and reliable continuous delivery.',
+      title: 'Backend & Database',
+      description: 'Building REST APIs, authentication flows, and database-backed applications.',
       skills: [
-        { name: 'Vite & Modern Bundlers', highlight: true },
-        { name: 'Git & GitHub Actions', highlight: true },
-        { name: 'Vitest / Jest / Playwright' },
-        { name: 'Docker basics' },
-        { name: 'Vercel / Cloudflare Workers' },
-        { name: 'Figma to Code Workflow' }
+        { name: 'Node.js', highlight: true },
+        { name: 'Express.js', highlight: true },
+        { name: 'MongoDB', highlight: true },
+        { name: 'PostgreSQL' },
+        { name: 'REST APIs' },
+        { name: 'JWT Authentication' }
       ]
     },
     {
-      title: 'Design Philosophy & Accessibility',
-      description: 'Focusing on humane ergonomics, typography, and inclusivity.',
+      title: 'Tools & Workflow',
+      description: 'Day-to-day tools for collaboration, debugging, and component documentation.',
       skills: [
-        { name: 'WCAG AAA Accessibility', highlight: true },
-        { name: 'Editorial Typography' },
-        { name: 'Information Hierarchy' },
-        { name: 'Responsive Breakpoint Strategy' },
-        { name: 'Design Tokens & Theming' }
+        { name: 'Git', highlight: true },
+        { name: 'GitHub', highlight: true },
+        { name: 'Postman' },
+        { name: 'Storybook' },
+        { name: 'Figma' }
       ]
+    }
+  ],
+
+  education: [
+    {
+      id: 'edu-1',
+      degree: 'BSc Mathematics',
+      institution: 'Netaji Subhas Open University',
+      period: '2023 — Present'
     }
   ],
 
   articles: [
     {
-      id: 'article-1',
-      title: 'The Calming Geometry of Editorial Web Interfaces',
-      publication: 'Substack / Medium',
-      date: 'Jan 2025',
-      readTime: '6 min read',
-      summary: 'Why modern web design is shedding noisy visual gimmicks in favor of classical typographic grids, deliberate negative space, and readable proportions.',
-      link: 'https://example.com/editorial-web'
-    },
-    {
-      id: 'article-2',
-      title: 'Eliminating Layout Shift in Web Fonts Without Guesswork',
-      publication: 'Frontend Weekly',
-      date: 'Nov 2024',
-      readTime: '8 min read',
-      summary: 'A deep dive into font fallback metric overrides, font-display strategies, and preventing layout jumps on low-bandwidth connections.',
-      link: 'https://example.com/font-layout-shifts'
-    },
-    {
-      id: 'article-3',
-      title: 'Designing for the 60fps Budget in React 19',
-      publication: 'Tech Notes',
-      date: 'Aug 2024',
-      readTime: '5 min read',
-      summary: 'Practical mental models for handling real-time streaming data, memoization traps, and concurrent rendering without lag.',
-      link: 'https://example.com/react-performance'
+      id: 'medium-profile',
+      title: 'Writing on Medium',
+      publication: 'Medium',
+      date: 'Ongoing',
+      readTime: 'Read on Medium',
+      summary:
+        'Notes on frontend development, React, Next.js, and building reusable design systems.',
+      link: 'https://medium.com/@hasibkazi'
     }
   ]
 };
