@@ -22,7 +22,7 @@ export const portfolioData: PortfolioData = {
     ],
     status: {
       available: true,
-      text: 'Open to opportunities'
+      text: 'Open to Full-Stack opportunities'
     },
     location: {
       city: 'Burdwan',
